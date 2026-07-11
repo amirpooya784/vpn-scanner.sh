@@ -16,7 +16,7 @@ A fast, read-only Bash utility for detecting common VPN, proxy, tunnel, relay, a
 Run directly from GitHub:
 
 ```bash
-sudo bash <(curl -fsSL https://raw.githubusercontent.com/amirpooya784/vpn-scanner.sh/main/vpn-scanner.sh)
+curl -fsSLO https://raw.githubusercontent.com/amirpooya784/vpn-scanner.sh/main/vpn-scanner.sh && sudo bash vpn-scanner.sh
 ```
 
 Replace `USERNAME` with your GitHub username.
@@ -24,7 +24,7 @@ Replace `USERNAME` with your GitHub username.
 Run a non-interactive scan:
 
 ```bash
-sudo bash <(curl -fsSL https://raw.githubusercontent.com/amirpooya784/vpn-scanner.sh/main/vpn-scanner.sh) --scan
+curl -fsSLO https://raw.githubusercontent.com/amirpooya784/vpn-scanner.sh/main/vpn-scanner.sh && sudo bash vpn-scanner.sh --scan
 ```
 
 ## Local Installation
